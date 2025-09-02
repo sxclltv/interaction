@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width,initial-scale=1"
+        /></head
+    ><style>
+        body {
+            background-color: transparent;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+        .square {
+            position: absolute;
+            inset: 0;
+            margin: auto;
+            width: 25px;
+            height: 25px;
+            filter: drop-shadow(0 0 3px #000);
+            border: solid 3px #fff;
+            animation: 2s linear 2s infinite rot;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform-origin: 50% 53%;
+        }
+        .fill {
+            width: 18px;
+            height: 18px;
+            background-color: #d8c078;
+        }
+        @keyframes rot {
+            0% {
+                transform: rotate(0);
+            }
+            50% {
+                transform: rotate(90deg);
+            }
+            100% {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+    <body>
+        <div class="square"><div class="fill"></div></div>
+    </body>
+</html>
